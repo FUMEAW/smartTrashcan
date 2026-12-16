@@ -1,5 +1,6 @@
 ## July 12th - Build 1 - 3hrs
 Today, I continued building with the the parts that CloudsAreCloudy on slack 3D printed for me, and started building. I put together the base, and soldered together some of the plastic trashcans. While doing this, I participated in a huddle for Stardance on Slack, where we had to present out projects. A challenge I faced today was that one of the parts sent to me was warped, so I had to discard it, preventing me from assembling one of the bins.
+
 <img width="581" height="413" alt="Screenshot 2026-12-13 at 10 50 49 PM" src="https://github.com/user-attachments/assets/9cdad37f-a239-4952-b717-ebe7a22cd188" />
 
 
