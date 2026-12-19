@@ -232,9 +232,8 @@ Today, I continued work on the build portion. I took a massive break to focus on
 - I plan to reiterate on this with a different archetype as this design didn't work well even after iterating many platform parts.
 
 Demo video:
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/cd346f40-ef34-47a1-9d45-f9cc625c0c6d" width="80%" controls></video>
-</p>
+
+https://github.com/user-attachments/assets/3cafa167-b831-4806-b2ad-9d5abfd90d0e
 
 Demo Pictures:
 
