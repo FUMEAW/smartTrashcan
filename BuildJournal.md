@@ -227,9 +227,20 @@ Today, I continued work on the build portion. I took a massive break to focus on
 ---
 
 # Final Project description:
-- Detail
-- Detail
+- While some sucesses happened during this build, as I got it to classify the items properly and tip some small items with the bin, it struggled to tip some objects which got stuck due to friction and size.
+- PCBs also had to be removed as they blocked items from falling in, though the did work and I used them sucessfully in code
+- I plan to reiterate on this with a different archetype as this design didn't work well even after iterating many platform parts.
 
 Demo video:
-Description:
-PCBS had to be removed...
+<p align="center">
+  <video src="https://github.com/user-attachments/assets/cd346f40-ef34-47a1-9d45-f9cc625c0c6d" width="80%" controls></video>
+</p>
+
+Demo Pictures:
+
+<img width="4284" height="5712" alt="IMG_6406" src="https://github.com/user-attachments/assets/3a76ac07-977c-40e2-b088-35dab747e3a7" />
+
+<img width="3024" height="4032" alt="IMG_6405" src="https://github.com/user-attachments/assets/04fe04dc-7c32-4e86-9ff6-9bc34f6da862" />
+
+
+
